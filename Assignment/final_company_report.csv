@@ -1,0 +1,5 @@
+Name,Age,Department,Salary,CustomerID,CustomerName,Performance_Score
+Alice,25.0,HR,50000.0,104,W Inc,1923.08
+Bob,30.0,Finance,60000.0,102,Y Solutions,1935.48
+David,45.0,Finance,63750.0,102,Y Solutions,1385.87
+Charlie,0.0,IT,70000.0,101,X Corp,70000.0

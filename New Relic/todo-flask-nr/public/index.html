@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App - New Relic Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- New Relic Browser Agent Snippet -->
+    <!-- This snippet collects performance data from the user's browser -->
+    <script>
+        window.NREUM||{};
+        window.NREUM.init={
+            privacy:{cookies_enabled:true},
+            ajax:{deny_list:["bam","nr-data.net"]},
+            distributed_tracing:{enabled:true}
+        };
+        window.NREUM.loader_config={agentID:"YOUR_AGENT_ID",licenseKey:"YOUR_LICENSE_KEY",applicationID:"YOUR_APP_ID"};
+        window.NREUM.info={beacon:"bam-cell.nr-data.net",errorBeacon:"bam-cell.nr-data.net",licenseKey:"YOUR_LICENSE_KEY",applicationID:"YOUR_APP_ID",sa:1};
+    </script>
+    <script src="https://js-agent.newrelic.com/nr-spa-1.300.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Todo App</h1>
+            <p class="subtitle">Monitored with New Relic APM</p>
+        </header>
+
+        <main>
+            <!-- Health Check Status -->
+            <div id="health-status" class="health-status loading">
+                <span class="status-dot"></span>
+                Checking server health...
+            </div>
+
+            <!-- Add Todo Form -->
+            <div class="add-todo-form">
+                <input 
+                    type="text" 
+                    id="todo-input" 
+                    placeholder="Add a new todo..." 
+                    autocomplete="off"
+                />
+                <button id="add-btn">Add Todo</button>
+            </div>
+
+            <!-- Todos List -->
+            <div class="todos-container">
+                <ul id="todos-list" class="todos-list">
+                    <li class="loading">Loading todos...</li>
+                </ul>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats">
+                <p>Total: <span id="total-count">0</span> | Completed: <span id="completed-count">0</span></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Flask + New Relic APM</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+
+5 ways to combine the data
+
+- concatinating
+- appending or stacking
+- interleaving -- ordered stacking
+- merging
+- match merge
+
+
+----------------------------------------------------------------------------------------
+Tasks
+
+- Loading the dataset
+- inspecting the data
+- handling missing values
+- standardizing categorical values
+- dealing with outliers
+- parsing and cleaning dates
+- creating a clean version of the dataset
+----------------------------------------------------------------------------------------
+
+Numeric Data dealing
+- Standardization
+- Normalization
+-------------------------------------------------------------------------------------------------------------
+4 kinds of Data
+- Nominal Data [Binomail/More than 2 results but not in order]
+- Ordinal Data [More than 2 results in order]
+- Interval Data [No true zero value]
+- Ratio Data / Rational Data [Zero value exists]
+-------------------------------------------------------------------------------------------------------------
+Types of statistics
+- Descriptive Statistics 
+- Inferential Statistics [p value]
+-------------------------------------------------------------------------------------------------------------
+For Categorical Data - Frequency, Percentage
+-------------------------------------------------------------------------------------------------------------
+Questions need to be asked about 
+- What is the type of the data ? (Categorical or Continious)
+- What sort of statistics are required ?
+-------------------------------------------------------------------------------------------------------------
+status quo --> unchanged scenario / keep things as it is --> Null Hypothesis --> there is no significant difference or association between the compared groups
+
+RNH -> reject null hypothesis
+
+obtained p value< 0.05 then reject null hypothesis
+-------------------------------------------------------------------------------------------------------------
+
+
+Types of variables
+
+- Identifier Variables (Looks like numbers )
+- Categorical Variables
+- Continous Variables
+- Date Time Variables
+
+-------------------------------------------------------------------------------------------------------------
+- Create Histogram for numerical variables (continous data)
+- To check distribution of the data we use histogram, (we'll get to know its normally distributed or not)
+
+- when analysing a continous variable we need to check the p-value to make the decision if visual
+representation is not clear. if the p<0.05 then we can reject the null hypothesis and conclude that
+this variable is normally distributed.
+
+- if the variable is normally distributed we will run parametric tests if not we will go with non parametric tests
+
+- if we know how many parameters the model gonna learn then they are called parametric tests ex linear regression
+- other goes with non parametric test , ex : decision tree
+
+
+
+-------------------------------------------------------------------------------------------------------------------
+
+- When we are analysing 2 numerical variables, we can check the corelation between them.
+- Corelation Value lies between -1 to 1.
+- -1 means perfect negative corelation, 0 no corelation, 1 means perfect positive corelation, 
+  0-0.5[weak positive], 0.5-1[Strong negative]
+- We create scatter plot for both the variables.
+  
+-----------------------------------------------------------------------------------------------------------
+
+Linear regression
+=================
+- all the variables must be numerical in nature and atleast 2 variables should be there.
+- one variable should be dependent(target variable) and other all should be independent.
+- for categorical variables we do encoding , for binomial data we do one hot encoding. more than 2 then we do label encoding
+
+Bivariate Regression -> only two variables exists
+
+Equation  ==>   Yi= B0+B1Xi+Ei
+
+Strength of Linear Regression
+=============================
+- Corelation value is R value {Gives relation value}.
+- As R may be -ve so we square R value.
+- R^2 tells the strength of relationship.
+- p value says the association [for only categorical variables comparision]
+
+- Two metrics we need to see is R^2 and Adjusted R^2
+
+
+--> Objective is to find a optimal line which minimizes RMSE [root mean squared error]
+
+sum(Yi-Y_i)^2
+
+
+Coeffiecient of Determination(r^2)
+----------------------------------
+
+r^2= Explained Variation / Total  Variaiton
+
+value between (0-1)
+
+r^2= SSR/SST
+---------------------------------------------------------------------------------------------------------------------
+
+
+
+Whenever we perform linear regression we need to check 5 assumptions and make sure that your data meets those assumptions
+- the relationship should be linear btw x and y
+- the data should be normally distributed
+- no auto corelation - only check on y variable
+- No multi colinearity
+- No hetro scadasticity
+
+----------------------------------------------------------------------------------------------------------------
+
+Variable/Feature Selection
+==========================
+- forward selection
+- backward elimination
+- stepwise regression
+- recursive feature elimination
+- regularization (LASSO)
+- Dimensionality reduction (PCA)
